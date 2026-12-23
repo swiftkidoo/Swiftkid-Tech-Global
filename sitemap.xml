@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://swiftkid-tech-global.vercel.app/index.html</loc>
+    <loc>https://swiftkid-tech-global.vercel.app/</loc>
   </url>
   <url>
     <loc>https://swiftkid-tech-global.vercel.app/services.html</loc>
@@ -12,10 +12,10 @@
   <url>
     <loc>https://swiftkid-tech-global.vercel.app/portfolio.html</loc>
   </url>
-   <url>
+  <url>
     <loc>https://swiftkid-tech-global.vercel.app/contact.html</loc>
   </url>
-   <url>
+  <url>
     <loc>https://swiftkid-tech-global.vercel.app/about</loc>
   </url>
 </urlset>
